@@ -1,6 +1,6 @@
 ## Hi there 👋
 
-# 👨‍💻 Shakhweb — Full Stack Developer
+# Full Stack Developer
 
 Hey there! I'm **Shakhweb**, a passionate **Frontend & Backend Developer** who loves building modern, fast, and user-friendly web applications.  
 I focus on clean code, creative UI, and scalable backend solutions.
