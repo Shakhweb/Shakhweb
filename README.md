@@ -30,17 +30,6 @@ I focus on clean code, creative UI, and scalable backend solutions.
 
 ---
 
-## 📈 My Stats
-
-| Skill | Level |
-|-------|--------|
-| Frontend Development | ⭐⭐⭐⭐☆ |
-| Backend Development | ⭐⭐⭐⭐☆ |
-| UI/UX Design | ⭐⭐⭐☆☆ |
-| API Integration | ⭐⭐⭐⭐☆ |
-| Git & Version Control | ⭐⭐⭐⭐⭐ |
-
----
 
 ## 📂 Featured Projects
 
