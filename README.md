@@ -1,61 +1,59 @@
-## Hi there 👋
-
-# Full Stack Developer
-
-Hey there! I'm **Shakhweb**, a passionate **Frontend & Backend Developer** who loves building modern, fast, and user-friendly web applications.  
-I focus on clean code, creative UI, and scalable backend solutions.
-
----
-
-## 🚀 About Me
-
-- 💻 Full Stack Developer (Frontend + Backend)
-- 🌐 Focused on **JavaScript**, **React**, **Node.js**, and **Express**
-- 🎨 Lover of clean design & UX
-- 🧠 Always learning and exploring new technologies
-- 🌍 From Uzbekistan
-
----
-
-## 🛠️ Tech Stack
-
-**Frontend:**  
-⚛️ React.js • Next.js • Tailwind CSS • JavaScript (ES6+) • HTML5 • CSS3  
-
-**Backend:**  
-🧩 Node.js • Express.js • MongoDB • REST APIs  
-
-**Tools & Others:**  
-🛠️ Git • GitHub • VS Code • Postman • Vite • NPM  
-
----
+# <samp><span><img src="https://i.ibb.co/FLs3HL9K/giphy.gif" height="30px" width="30px"> hi</span>, <span style="color:#22c55e;">I</span>'m <sub style="color: #3b82f6; animation: wiggle 2s infinite;">Muhammad Umar</sub></samp>
+> <samp><b>💻 Frontend Developer</b> | 1 years of experience</samp>  
+> <samp><b>🛠️ Currently learning</b> | <kbd>Backend Development</kbd></samp>  
+> <samp><b>📂 Passionate about</b> | coding, building projects, and learning new tech</samp>
 
 
-## 📂 Featured Projects
+<p align="left">
+  <a href="https://t.me/byumardev"><img src="https://img.shields.io/badge/Telegram-1D1D1D?style=for-the-badge&logo=telegram&logoColor=26A5E4" height="35" /></a>&nbsp;
+  <a href="https://www.youtube.com/@codeby-umar"><img src="https://img.shields.io/badge/YouTube-1D1D1D?style=for-the-badge&logo=youtube&logoColor=FF0000" height="35" /></a>&nbsp;
+   <a href="https://t.me/Codewithbyumar"><img src="https://img.shields.io/badge/Channel-1D1D1D?style=for-the-badge&logo=telegram&logoColor=26A5E4" height="35" /></a>&nbsp;
+  <a href="https://www.instagram.com/codeby.umar/"><img src="https://img.shields.io/badge/Instagram-1D1D1D?style=for-the-badge&logo=instagram&logoColor=E4405F" height="35" /></a>
+</p>
 
-| Project | Description |
-|----------|-------------|
-| **Portfolio Website** | My personal developer portfolio built with React & Tailwind |
-| **Task Manager API** | Node.js + Express REST API for managing user tasks |
-| **E-Commerce App** | Full-stack MERN project with authentication and admin dashboard |
+### 🛠️ Tech Stack
 
----
+<code><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" width="30px" title="HTML5"></code>
+<code><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" width="30px" title="CSS3"></code>
+<code><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/sass/sass-original.svg" width="30px" title="Sass"></code>
+<code><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-original.svg" width="30px" title="Bootstrap"></code>
+<code><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" width="30px" title="JavaScript"></code>
+<code><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" width="30px" title="React"></code>
+<code><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redux/redux-original.svg" width="30px" title="Redux"></code>
+<code><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/materialui/materialui-original.svg" width="30px" title="Material-UI"></code>
+<code><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nextjs/nextjs-original.svg" width="30px" title="Next.js"></code>
+<code><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/graphql/graphql-plain.svg" width="30px" title="GraphQL"></code>
+<code><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" width="30px" title="Python"></code>
+<code><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" width="30px" title="Figma"></code>
 
-## 💡 What I’m Currently Working On
+<p align="start">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=codeby-umar&theme=tokyonight" height="150px" />
+   <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=codeby-umar&theme=tokyonight&utcOffset=5" height="150px" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=codeby-umar&theme=tokyonight" height="150px" />
+</p>
 
-- 🔧 Building new open-source components
-- 📚 Learning **TypeScript** and **Next.js**
-- 🌱 Exploring backend optimization and API security
 
----
+<div align="center">
+<!-- <picture>
+  <source media="(prefers-color-scheme: dark)" 
+  srcset="https://github.com/Samprit74/Samprit74/blob/output/github-contribution-grid-snake-dark.svg?raw=true">
+  <source media="(prefers-color-scheme: light)" 
+  srcset="https://github.com/Samprit74/Samprit74/blob/output/github-contribution-grid-snake.svg?raw=true">
+  <img alt="github contribution grid snake animation" 
+  src="https://github.com/Samprit74/Samprit74/blob/output/github-contribution-grid-snake.svg?raw=true" width="100%">
+</picture> -->
 
-## 📬 Contact Me
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/abozanona/abozanona/output/pacman-contribution-graph-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/abozanona/abozanona/output/pacman-contribution-graph.svg">
+  <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/abozanona/abozanona/output/pacman-contribution-graph.svg">
+</picture>
+</div>
 
-📧 **Email:** shakhweb@example.com  
-🌐 **GitHub:** [github.com/Shakhweb](https://github.com/Shakhweb)  
-💼 **Portfolio:** *Coming soon...*
 
----
 
-⭐ **If you like my projects, don’t forget to give a star!**  
-“Code. Design. Build. Repeat.” 🚀
+
+
+
+
+
